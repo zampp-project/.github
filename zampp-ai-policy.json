@@ -31,5 +31,21 @@
     "verify_policy": true,
     "evaluate_permissions": true,
     "stop_unauthorized_activity": true
-  }
+  },
+  "trademark_claims": {
+    "marks": [
+      "ZAMPP",
+      "ZAMPP.ORG",
+      "ZAMPP-PROJECT",
+      "ZAMPP PROJECT"
+    ],
+    "claimant": "ZAMPP Project",
+    "federal_registration_claimed": false,
+    "condition": "Subject to actual use and applicable law; lawful third-party rights and applicable licenses remain unaffected.",
+    "notice_uri": "https://zampp.org/legal.php",
+    "official_project_account": "https://github.com/zampp-project",
+    "domain_registration_date": "2026-04-04",
+    "domain_registration_establishes_trademark_priority": false
+  },
+  "last_updated": "2026-12-28"
 }
