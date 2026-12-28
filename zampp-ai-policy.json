@@ -1,0 +1,35 @@
+{
+  "specification": "ZAIPP",
+  "version": "1.0",
+  "policy_id": "ZAIPP-1.0",
+  "rights_holder": "ZAMPP Project",
+  "copyright": "Copyright © 2026-2027 ZAMPP Project.",
+  "official_authority": "https://zampp.org/",
+  "policy_uri": "https://zampp.org/ai-policy.php",
+  "specification_uri": "https://zampp.org/zaipp.php",
+  "scope": {
+    "original_zampp_material": true,
+    "zampp_integration_material": "eligible original contributions only",
+    "third_party_ownership_claimed": false,
+    "unmodified_upstream_material": false
+  },
+  "authorization": {
+    "authority": "ZAMPP Project Owner",
+    "unauthorized_analysis": "deny",
+    "unauthorized_replication": "deny",
+    "unauthorized_ai_training": "deny",
+    "release_impersonation": "deny",
+    "condition": "Where authorization is required by applicable licenses or law"
+  },
+  "rights_preservation": {
+    "upstream_licenses": true,
+    "applicable_law": true,
+    "lawful_security_research": true
+  },
+  "agent_compliance": {
+    "discover_policy": true,
+    "verify_policy": true,
+    "evaluate_permissions": true,
+    "stop_unauthorized_activity": true
+  }
+}
