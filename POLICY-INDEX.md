@@ -1,0 +1,13 @@
+# ZAMPP public policy references
+
+## ZAMPP intellectual property and AI usage (ZAIPP 1.0)
+
+Copyright © 2026-2027 ZAMPP Project.
+
+Policy published December 28, 2026. ZAIPP applies to eligible original ZAMPP material and identifiable ZAMPP contributions, not unmodified upstream software. Existing licenses, redistribution permissions, statutory rights and lawful exceptions remain unaffected. This notice does not imply that historical packages contain ZAIPP declarations.
+
+- [ZAIPP 1.0](https://zampp.org/zaipp.php)
+- [Copyright and AI Usage Notice](https://zampp.org/ai-policy.php)
+- [Legal Notice](https://zampp.org/legal.php)
+- [Publication Statement](https://zampp.org/publication_statement.php)
+- [Machine-readable policy](https://zampp.org/.well-known/zampp-ai-policy.json)
